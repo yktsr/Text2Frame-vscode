@@ -41,5 +41,14 @@
     "@typescript-eslint/parser": "^6.x",
     "eslint": "^8.x",
     "typescript": "^5.3.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yktsr/Text2Frame-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yktsr/Text2Frame-vscode/issues"
+  },
+  "homepage": "https://github.com/yktsr/Text2Frame-vscode#readme"
 }
+
